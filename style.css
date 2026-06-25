@@ -1,0 +1,114 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#121212;
+    color:white;
+    font-family:Arial, sans-serif;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background:#1b1b1b;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 10px;
+}
+
+.btn-menu{
+    background:#d89b2b;
+    color:black;
+    padding:10px 20px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hero{
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+section{
+    padding:80px 10%;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.grid-servicos{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1e1e1e;
+    padding:25px;
+    border-radius:10px;
+}
+
+.card span{
+    color:#d89b2b;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.equipa-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.barbeiro{
+    text-align:center;
+}
+
+.barbeiro img{
+    width:100%;
+    border-radius:10px;
+}
+
+form{
+    max-width:600px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input,
+select,
+textarea{
+    padding:15px;
+    border:none;
+    border-radius:8px;
+}
+
+button{
+    background:#d89b2b;
+    border:none;
+    padding:15px;
+    cursor:pointer;
+    font-weight:bold;
+    border-radius:8px;
+}
+
+ul{
+    margin-top:20px;
+}

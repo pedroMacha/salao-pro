@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corte Certo Barber Shop</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- MENU -->
+    <header>
+        <div class="logo">✂ Corte Certo</div>
+
+        <nav>
+            <a href="#servicos">Serviços</a>
+            <a href="#equipa">Equipa</a>
+            <a href="#marcacao">Marcação</a>
+            <a href="#contactos">Contactos</a>
+        </nav>
+
+        <a href="#marcacao" class="btn-menu">Marcar</a>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Corte Certo Barber Shop</h1>
+        <p>Estilo, elegância e profissionalismo.</p>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos">
+
+        <h2>Serviços e Preços</h2>
+
+        <div class="grid-servicos">
+
+            <div class="card">
+                <h3>Corte Clássico</h3>
+                <p>30 Minutos</p>
+                <span>500 MT</span>
+            </div>
+
+            <div class="card">
+                <h3>Fade / Degradê</h3>
+                <p>40 Minutos</p>
+                <span>700 MT</span>
+            </div>
+
+            <div class="card">
+                <h3>Corte + Barba</h3>
+                <p>50 Minutos</p>
+                <span>900 MT</span>
+            </div>
+
+            <div class="card">
+                <h3>Barba</h3>
+                <p>20 Minutos</p>
+                <span>300 MT</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- EQUIPA -->
+    <section id="equipa">
+
+        <h2>A Nossa Equipa</h2>
+
+        <div class="equipa-grid">
+
+            <div class="barbeiro">
+                <img src="imagens/barbeiro1.jpg" alt="">
+                <h3>Pedro</h3>
+                <p>Especialista em Fade</p>
+            </div>
+
+            <div class="barbeiro">
+                <img src="imagens/barbeiro2.jpg" alt="">
+                <h3>João</h3>
+                <p>Cortes Modernos</p>
+            </div>
+
+            <div class="barbeiro">
+                <img src="imagens/barbeiro3.jpg" alt="">
+                <h3>Carlos</h3>
+                <p>Barba e Acabamentos</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- MARCAÇÃO -->
+    <section id="marcacao">
+
+        <h2>Reserva o teu horário</h2>
+
+        <form>
+
+            <input type="text" id="nome" placeholder="Nome Completo" required>
+
+            <input type="tel" id="telefone" placeholder="Telefone" required>
+
+            <select id="servico">
+                <option>Corte Clássico</option>
+                <option>Fade / Degradê</option>
+                <option>Corte + Barba</option>
+                <option>Barba</option>
+            </select>
+
+            <select id="barbeiro">
+                <option>Sem preferência</option>
+                <option>Pedro</option>
+                <option>João</option>
+                <option>Carlos</option>
+            </select>
+
+            <input type="date" id="data">
+
+            <input type="time" id="hora">
+
+            <textarea id="obs" placeholder="Observações"></textarea>
+
+            <button type="button" onclick="enviarWhatsApp()">
+                Confirmar Marcação
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- CONTACTOS -->
+    <section id="contactos">
+
+        <h2>Contactos</h2>
+
+        <p><strong>Endereço:</strong> Av. Julius Nyerere, Maputo</p>
+
+        <p><strong>Telefone:</strong> +258 84 123 4567</p>
+
+        <h3>Horário</h3>
+
+        <ul>
+            <li>Segunda a Sexta: 08h00 - 19h00</li>
+            <li>Sábado: 08h00 - 17h00</li>
+            <li>Domingo: Encerrado</li>
+        </ul>
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
